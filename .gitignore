@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+*.venv/
+.venv/
+__pycache__/
+*.pyc
+geckodriver.log
